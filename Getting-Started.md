@@ -4,7 +4,7 @@
 Welcome to MAP-AI, a Self-Discovery Tool utilizing advanced AI algorithms. This guide will help you set up the project on your local system.
 
 ## Prerequisites
-- Ensure you have [Python](https://www.python.org/downloads/) (version x.x.x or higher) installed.
+- Ensure you have [Python](https://www.python.org/downloads/) (version 3.8.6 or higher) installed.
 - Basic knowledge of Git and GitHub.
 
 ## Installation Steps
