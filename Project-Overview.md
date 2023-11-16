@@ -12,7 +12,3 @@ MAP-AI is a Self-Discovery Tool that leverages advanced AI algorithms to help in
 ## Contributing to the Project
 We welcome contributions from developers, AI enthusiasts, and anyone interested in personal development tools. Please see our [Contribution Guidelines] page for more information.
 
-## Contact and Support
-For questions or support, please reach out to us at:
-- Email: elijah981@gmail.com
-- WhatsApp/Mobile: 7405403341
