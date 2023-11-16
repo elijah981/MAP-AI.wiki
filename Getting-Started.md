@@ -1,5 +1,3 @@
-# Getting Started with MAP-AI
-
 ## Introduction
 Welcome to MAP-AI, a Self-Discovery Tool utilizing advanced AI algorithms. This guide will help you set up the project on your local system.
 
