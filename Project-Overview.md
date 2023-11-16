@@ -10,5 +10,5 @@ MAP-AI is a Self-Discovery Tool that leverages advanced AI algorithms to help in
 - **Insight Generation**: Generate insights to help users understand their unique abilities.
 
 ## Contributing to the Project
-We welcome contributions from developers, AI enthusiasts, and anyone interested in personal development tools. Please see our [Contribution Guidelines] page for more information.
+We welcome contributions from developers, AI enthusiasts, and anyone interested in personal development tools. Please see our [Contribution Guidelines](https://github.com/elijah981/MAP-AI/wiki/Contribution-Guidelines) page for more information.
 
