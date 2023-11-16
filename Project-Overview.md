@@ -1,5 +1,3 @@
-# Project Overview: MAP-AI
-
 ## Introduction
 MAP-AI is a Self-Discovery Tool that leverages advanced AI algorithms to help individuals identify their unique Motivated Abilities Pattern® (MAP®). It is based on the System for Identifying Motivated Abilities (SIMA®) formulated by Arthur Miller Jr. and Bill Burns.
 
